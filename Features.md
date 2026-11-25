@@ -9,5 +9,8 @@ Aeon adds portfolio-focused administration and content tools to WordPress.
 - Default featured images, SVG upload validation and WebP uploads.
 - Comment and pingback controls for Posts and Pages.
 - Front-end admin-bar hiding while scrolling.
+- Flux environment synchronisation with signed Post and Page pulls, local revisions, mappings and guarded remote writes.
+- Flux WP-CLI diagnostics and remote-to-local pull commands.
+- Flux production connectivity checks use a signed, read-only handshake.
 
 See the repository README for setup and implementation details.
